@@ -2983,5 +2983,10 @@
     "path": "media/barbacoa/lomo-mostaza-manzana-heavy-sueco-2026.webp",
     "bytes": 450854,
     "sha256": "065d0f5ca38ecc11d0868f107a7db045e6a82ce68355f8c5dcf26ddbf5edf548"
+  },
+  {
+    "path": "media/metal-games/kid-a-mnesia-exhibition-2021.jpg",
+    "bytes": 864331,
+    "sha256": "a4a4d9a859b5cfb3ff97a09cbe42499ce79e41e152aa7753054cd260427d1b3a"
   }
 ]
