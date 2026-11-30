@@ -2998,5 +2998,15 @@
     "path": "media/news/death-legacy-blood-revenge-2026.webp",
     "bytes": 265262,
     "sha256": "182e104c920a19c4278246cd95537b12de03ef21d93a638fbaa70019774b1b77"
+  },
+  {
+    "path": "media/news/leyendas-2027-cartel-completo.png",
+    "bytes": 1088633,
+    "sha256": "38c167e664e50c94be8fd492101ec073e871c2d2ef98aac349f273bf3638f621"
+  },
+  {
+    "path": "media/news/fearless-v-riding-winds-2026.jpg",
+    "bytes": 52296,
+    "sha256": "200b6455f92ecba4a3d5458addd12d62371cd5538397ceb8d4de2fdb1febd5d3"
   }
 ]
