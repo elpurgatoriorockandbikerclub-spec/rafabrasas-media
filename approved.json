@@ -2988,5 +2988,15 @@
     "path": "media/metal-games/kid-a-mnesia-exhibition-2021.jpg",
     "bytes": 864331,
     "sha256": "a4a4d9a859b5cfb3ff97a09cbe42499ce79e41e152aa7753054cd260427d1b3a"
+  },
+  {
+    "path": "media/news/illumishade-monsters-melissa-bonny-2026.jpg",
+    "bytes": 2964900,
+    "sha256": "5267ea94bf118dc1e4b0695f1f43e7219885f86d43b4befb8e541c8505da33d8"
+  },
+  {
+    "path": "media/news/death-legacy-blood-revenge-2026.webp",
+    "bytes": 265262,
+    "sha256": "182e104c920a19c4278246cd95537b12de03ef21d93a638fbaa70019774b1b77"
   }
 ]
