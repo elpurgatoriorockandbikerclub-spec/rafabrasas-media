@@ -3018,5 +3018,10 @@
     "path": "media/news/karnivool-wheel-madrid-2027.jpg",
     "bytes": 242130,
     "sha256": "96d50e84c033b44eb89d3c44b77f15b6987eac55fc0599cbf865cbab35537ce4"
+  },
+  {
+    "path": "media/brasero/mago-oz-show-comunicado-pegatinas-2026.webp",
+    "bytes": 688114,
+    "sha256": "d18d6c07d312da67eae394e43da10e6bae2fe3abe2af804f839ab7b96948967b"
   }
 ]
