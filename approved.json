@@ -3023,5 +3023,15 @@
     "path": "media/brasero/mago-oz-show-comunicado-pegatinas-2026.webp",
     "bytes": 688114,
     "sha256": "d18d6c07d312da67eae394e43da10e6bae2fe3abe2af804f839ab7b96948967b"
+  },
+  {
+    "path": "media/news/dream-theater-madrid-2027.jpg",
+    "bytes": 163913,
+    "sha256": "6673823625445e172cd5f90213664fc7d9364d68cd0cc6e8b3b69e3b64e8a3d2"
+  },
+  {
+    "path": "media/news/ignite-still-wide-awake-2027.jpg",
+    "bytes": 132587,
+    "sha256": "71e1bb07634129ec21d9e1afb84282152e699abb008b7c7620eb434ed4c0d85f"
   }
 ]
