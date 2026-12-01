@@ -3008,5 +3008,15 @@
     "path": "media/news/fearless-v-riding-winds-2026.jpg",
     "bytes": 52296,
     "sha256": "200b6455f92ecba4a3d5458addd12d62371cd5538397ceb8d4de2fdb1febd5d3"
+  },
+  {
+    "path": "media/news/akhlys-espana-2027.jpeg",
+    "bytes": 278096,
+    "sha256": "4aca9a75121bad260067bffcd3f88e4753686a705297e2ba626c0615bc59b148"
+  },
+  {
+    "path": "media/news/karnivool-wheel-madrid-2027.jpg",
+    "bytes": 242130,
+    "sha256": "96d50e84c033b44eb89d3c44b77f15b6987eac55fc0599cbf865cbab35537ce4"
   }
 ]
