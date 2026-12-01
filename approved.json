@@ -3033,5 +3033,10 @@
     "path": "media/news/ignite-still-wide-awake-2027.jpg",
     "bytes": 132587,
     "sha256": "71e1bb07634129ec21d9e1afb84282152e699abb008b7c7620eb434ed4c0d85f"
+  },
+  {
+    "path": "media/news/beartooth-barcelona-2027.jpg",
+    "bytes": 251068,
+    "sha256": "03acafd7203dfb602bcc036e30542998934d26c7b5241733dbf958361b5da69a"
   }
 ]
