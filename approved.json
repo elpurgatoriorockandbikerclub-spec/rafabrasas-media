@@ -1,5 +1,15 @@
 [
   {
+    "path": "media/news/desolation-metal-days-2026.png",
+    "bytes": 237077,
+    "sha256": "edf13b5279ef7d82d892a7def8d8fba216e8478bc4d04ebce4159836394fec80"
+  },
+  {
+    "path": "media/brasero/jero-ramiro-granada-cancelacion-2026.webp",
+    "bytes": 75146,
+    "sha256": "a63ee0177155fbebabfed34232b3b7223ab0ccbe2041d443a09ec1ef5e08ec58"
+  },
+  {
     "path": "media/news/krisiun-napalm-records-2026.jpg",
     "bytes": 170682,
     "sha256": "6e3f03d0aaec033eb01456816ef56c1281d28ecce83c8f5babc3ae050ddf2f2d"
