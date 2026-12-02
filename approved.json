@@ -1,5 +1,10 @@
 [
   {
+    "path": "media/news/krisiun-napalm-records-2026.jpg",
+    "bytes": 170682,
+    "sha256": "6e3f03d0aaec033eb01456816ef56c1281d28ecce83c8f5babc3ae050ddf2f2d"
+  },
+  {
     "path": "media/news/robe-sello-correos-2026.jpg",
     "bytes": 131158,
     "sha256": "ef35ab741f381a028344bc88b15e53aa309d8ba9f28bfd538e3a2d40f2784cd5"
