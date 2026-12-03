@@ -1,5 +1,20 @@
 [
   {
+    "path": "media/news/the-halo-effect-espana-2027.jpg",
+    "bytes": 1863238,
+    "sha256": "d62b74f604c8807b0d523088d7ed0646f328a02d8672d2dcd67398b5ec2cf1a5"
+  },
+  {
+    "path": "media/news/charlotte-wessels-weeping-madonna-2026.jpg",
+    "bytes": 353635,
+    "sha256": "cf6e7da70624c5acd25011cac37b508d82e813bd94f0fe6bf01bbe85fae97051"
+  },
+  {
+    "path": "media/news/the-halo-effect-mechanism-of-loss-2026.jpg",
+    "bytes": 214899,
+    "sha256": "39b9e25ab24c71db2752125accb8cc3f5ce20fda4a7e1732fd329a8a4e1fde8e"
+  },
+  {
     "path": "media/news/legion-of-the-damned-defiant-resurrection-2027.jpg",
     "bytes": 54548,
     "sha256": "6a7131901d5147a31f3bc09f5ada64b3e3f681281087196228ab44d02185dc5d"
