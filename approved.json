@@ -1,5 +1,20 @@
 [
   {
+    "path": "media/news/legion-of-the-damned-defiant-resurrection-2027.jpg",
+    "bytes": 54548,
+    "sha256": "6a7131901d5147a31f3bc09f5ada64b3e3f681281087196228ab44d02185dc5d"
+  },
+  {
+    "path": "media/news/heilung-slagt-2026.jpg",
+    "bytes": 200848,
+    "sha256": "80ba3dbf4b936170bdab38ede6db0cf4699cc967cc29a05039bba887f89a9ec5"
+  },
+  {
+    "path": "media/news/zotal-un-ramito-de-violentas-2026.jpg",
+    "bytes": 321104,
+    "sha256": "4ebd9a59d49e52235ffbd2cd8a7c9f7ee9a24858e4acc57362986df6b1166df8"
+  },
+  {
     "path": "media/news/rock-imperium-2027-cartel-final.jpg",
     "bytes": 485115,
     "sha256": "d98d274be459e4ef1236e8f6b185bf29de1fb4e51e9f865e6a419470456c9b18"
