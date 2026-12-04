@@ -1,5 +1,25 @@
 [
   {
+    "path": "media/news/crownshift-the-shadows-we-buried-2026.jpg",
+    "bytes": 205088,
+    "sha256": "5f12dd5d70070379a7ff38bd0e452458ec9200ff57c1329bf2113a5799a3cd7e"
+  },
+  {
+    "path": "media/news/ederny-tu-silencio-2026.jpg",
+    "bytes": 161504,
+    "sha256": "6bd157c2688b1640c95aea2464b61f3e55becf8597ac75f3906d272dc2a7669a"
+  },
+  {
+    "path": "media/news/enemy-inside-monster-2026.jpg",
+    "bytes": 117777,
+    "sha256": "59ab89022668387f19c43b47b94f7bd4397b56e0adf515ac47fc1ff66e36040c"
+  },
+  {
+    "path": "media/news/mastodon-supernaut-2026.jpg",
+    "bytes": 130024,
+    "sha256": "ca8d8c2efd20f07ea5805f50e315a799e437f96a4ea9c8d57cd8d824e092d39d"
+  },
+  {
     "path": "media/news/the-halo-effect-espana-2027.jpg",
     "bytes": 1863238,
     "sha256": "d62b74f604c8807b0d523088d7ed0646f328a02d8672d2dcd67398b5ec2cf1a5"
