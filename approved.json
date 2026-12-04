@@ -1,5 +1,15 @@
 [
   {
+    "path": "media/news/desastre-santa-remuneracion-2026.jpg",
+    "bytes": 239240,
+    "sha256": "c1ec7c7030cdbf05c7d7c608c38ae2185b4f214917ee0117adf9d010a339540b"
+  },
+  {
+    "path": "media/news/ingested-concrete-casket-2026.jpg",
+    "bytes": 259677,
+    "sha256": "f65d4230517acde63fc9181b76258e47b35941eb7c3ecfae03c531dddd5fdc43"
+  },
+  {
     "path": "media/news/crownshift-the-shadows-we-buried-2026.jpg",
     "bytes": 205088,
     "sha256": "5f12dd5d70070379a7ff38bd0e452458ec9200ff57c1329bf2113a5799a3cd7e"
