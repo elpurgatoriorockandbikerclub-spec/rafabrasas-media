@@ -1,5 +1,20 @@
 [
   {
+    "path": "media/news/estallido-grisu-el-ruido-empieza-aqui-2026.jpg",
+    "bytes": 103066,
+    "sha256": "33f937836a397867cb0f243eb33adcdd610e7eb61628bff6009af443ceaf3404"
+  },
+  {
+    "path": "media/news/rockela-almagro-2026.jpg",
+    "bytes": 135237,
+    "sha256": "efb3222ff58ab25ca0ba2eac6672a5a1b6a1bde2817d0246b27f37940177ee4c"
+  },
+  {
+    "path": "media/barbacoa/hamburguesas-vacuno-provolone-industrial-2026.webp",
+    "bytes": 427322,
+    "sha256": "67f273cb0b301e813d5a995ef5287c6539fb59f1a4584f81b16f1fdc289024fc"
+  },
+  {
     "path": "media/news/desastre-santa-remuneracion-2026.jpg",
     "bytes": 239240,
     "sha256": "c1ec7c7030cdbf05c7d7c608c38ae2185b4f214917ee0117adf9d010a339540b"
