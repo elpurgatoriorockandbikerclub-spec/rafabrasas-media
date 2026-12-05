@@ -1,5 +1,15 @@
 [
   {
+    "path": "media/news/gothminister-vitoria-2027.jpg",
+    "bytes": 400472,
+    "sha256": "83e6822f0e68cf8aba39d52859d52dd2d84f23c931055d3b6c221464245a6458"
+  },
+  {
+    "path": "media/news/savage-lands-blind-architects-2026.jpg",
+    "bytes": 94576,
+    "sha256": "f90012f90e83f247e2a241bbf6b9e400533f036d4653f6ccfb8bdf0195a5a021"
+  },
+  {
     "path": "media/news/estallido-grisu-el-ruido-empieza-aqui-2026.jpg",
     "bytes": 103066,
     "sha256": "33f937836a397867cb0f243eb33adcdd610e7eb61628bff6009af443ceaf3404"
