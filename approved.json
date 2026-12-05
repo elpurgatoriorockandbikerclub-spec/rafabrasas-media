@@ -3148,5 +3148,15 @@
     "path": "media/news/beartooth-barcelona-2027.jpg",
     "bytes": 251068,
     "sha256": "03acafd7203dfb602bcc036e30542998934d26c7b5241733dbf958361b5da69a"
+  },
+  {
+    "path": "media/news/fresno-rock-2026.jpg",
+    "bytes": 319385,
+    "sha256": "6003bc005964fbb44ea9565a3a916c64b93ad40876d8f493d6fad36c36dcd33c"
+  },
+  {
+    "path": "media/news/cobardes-con-la-musica-a-otra-parte-2027.jpg",
+    "bytes": 176033,
+    "sha256": "0d02cebecb21756d9fae66057817fa6619990e632f49d9a1e3aed8857ac4f965"
   }
 ]
