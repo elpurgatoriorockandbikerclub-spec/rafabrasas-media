@@ -1,5 +1,25 @@
 [
   {
+    "path": "media/news/gothminister-we-are-all-demons-tour-2027.jpg",
+    "bytes": 585310,
+    "sha256": "7c9379e5695fe9e56a43d684c26ddc1b57399a93adc46cca6e0cddff25948b4a"
+  },
+  {
+    "path": "media/news/root-jiri-big-boss-valter.jpg",
+    "bytes": 335818,
+    "sha256": "822462aeee3925d18d77bdafc31998d3f9aa835fdd842d160e8966e7f49ad6ec"
+  },
+  {
+    "path": "media/news/holy-moses-countess-bathory-panic-2026.jpg",
+    "bytes": 403525,
+    "sha256": "37d7e21087946f442fbdcf7215daea7213cd90cc2142d3e900278a307248b4d3"
+  },
+  {
+    "path": "media/news/breaking-benjamin-endless-2027.jpg",
+    "bytes": 172132,
+    "sha256": "b1d518f063a814c858b98ef3af1feca417ca5d41ce8ce312f50cdd00ac484444"
+  },
+  {
     "path": "media/news/shaman-when-forever-comes-2026.jpg",
     "bytes": 333763,
     "sha256": "12b309aeb03e7308bf55c97f2d4c3c273e97ea287e1a7cc97fe3f2586de9850d"
