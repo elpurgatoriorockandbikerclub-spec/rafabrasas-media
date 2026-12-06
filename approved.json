@@ -3188,5 +3188,10 @@
     "path": "media/news/cobardes-con-la-musica-a-otra-parte-2027.jpg",
     "bytes": 176033,
     "sha256": "0d02cebecb21756d9fae66057817fa6619990e632f49d9a1e3aed8857ac4f965"
+  },
+  {
+    "path": "media/metal-games/kiss-pinball-2001-ps1-pal.jpg",
+    "bytes": 541517,
+    "sha256": "447e5a7154fa7d8a91ea783353dcc0a11ec1e7c775141e523fbb7de687f3f2a0"
   }
 ]
