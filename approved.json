@@ -1,5 +1,15 @@
 [
   {
+    "path": "media/news/shaman-when-forever-comes-2026.jpg",
+    "bytes": 333763,
+    "sha256": "12b309aeb03e7308bf55c97f2d4c3c273e97ea287e1a7cc97fe3f2586de9850d"
+  },
+  {
+    "path": "media/news/teksuo-the-swarm-rebirth-2026.jpg",
+    "bytes": 378762,
+    "sha256": "624ebdb9c3bb24629be1a3419d8c27c9f5713506b71ab699f04f7be7e10526ed"
+  },
+  {
     "path": "media/news/gothminister-vitoria-2027.jpg",
     "bytes": 400472,
     "sha256": "83e6822f0e68cf8aba39d52859d52dd2d84f23c931055d3b6c221464245a6458"
