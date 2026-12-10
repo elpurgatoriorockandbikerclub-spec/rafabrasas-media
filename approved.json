@@ -1,5 +1,15 @@
 [
   {
+    "path": "media/agenda/brothers-in-band-puertollano-2026.jpg",
+    "bytes": 294514,
+    "sha256": "68e0b4d343215d067ff93c95afd6759ae75b6f67cd8c79dbff40aa34d3018346"
+  },
+  {
+    "path": "media/news/dream-theater-living-the-dream-santiago-2027.jpg",
+    "bytes": 118744,
+    "sha256": "982660c6eb7573b79cf1770ad32fd2c2c29c9bab20aef65de0682737ef73d04a"
+  },
+  {
     "path": "media/news/vs-reforged-dustward-2026.webp",
     "bytes": 543240,
     "sha256": "ca8e4520d93b176c6115a3ae076a0b67213755c2c70bb55851aabdf2ba30d7af"
