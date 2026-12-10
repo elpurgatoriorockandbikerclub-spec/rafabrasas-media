@@ -1,5 +1,20 @@
 [
   {
+    "path": "media/news/vs-reforged-dustward-2026.webp",
+    "bytes": 543240,
+    "sha256": "ca8e4520d93b176c6115a3ae076a0b67213755c2c70bb55851aabdf2ba30d7af"
+  },
+  {
+    "path": "media/news/second-brain-blackshine-2026.jpg",
+    "bytes": 586320,
+    "sha256": "6d65b4634b27e494d1b36d01c3ee7c07d0fce79f708176e8acd0a96cefb4393f"
+  },
+  {
+    "path": "media/news/septicflesh-old-mans-child-hellripper-barcelona-2027.jpg",
+    "bytes": 229667,
+    "sha256": "75812e000c08d854fc30222ebb12dfcf51707ec7bb357ceaeec257eda558ea69"
+  },
+  {
     "path": "media/agenda/ama-extremoduro-directo-cuenca-2026.jpg",
     "bytes": 234436,
     "sha256": "e2c273c7ab329e342ffd6aaed4d4ca03f681435fdeb20a527438c19200fb9327"
