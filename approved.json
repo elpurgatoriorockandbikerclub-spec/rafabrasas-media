@@ -3233,5 +3233,20 @@
     "path": "media/metal-games/kiss-pinball-2001-ps1-pal.jpg",
     "bytes": 541517,
     "sha256": "447e5a7154fa7d8a91ea783353dcc0a11ec1e7c775141e523fbb7de687f3f2a0"
+  },
+  {
+    "path": "media/news/the-birras-terror-nueve-tiros-pie-2026.jpg",
+    "bytes": 312013,
+    "sha256": "081e5b8d83e829c1f60175621ea58d4ead18b711ce6ab978b7bbf52780802c5d"
+  },
+  {
+    "path": "media/news/overkill-forbidden-kryn-spain-2027.jpg",
+    "bytes": 289787,
+    "sha256": "8d7067b9e7d0dd02d26588d146e69527f3caf2cdc9db2e3d4eddf94a382212ff"
+  },
+  {
+    "path": "media/barbacoa/calabazas-doom-lentejas-setas-2026.webp",
+    "bytes": 318386,
+    "sha256": "a5735059e513807a968b5c2d2a24b30d0c5dfadfd24b22541b0ca24bf3ff4466"
   }
 ]
