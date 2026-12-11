@@ -1,5 +1,15 @@
 [
   {
+    "path": "media/news/the-obsessed-live-fast-love-hard-die-free-2027.jpg",
+    "bytes": 1148095,
+    "sha256": "e996eb502e6b55fcbf8de19a8db982987772e860304b45dbedadb0a118a4a462"
+  },
+  {
+    "path": "media/news/enforcer-metal-commandments-2027.jpg",
+    "bytes": 69607,
+    "sha256": "10b581a6c55e9f304594a4982b9295ed1bd8e6c2ba6a1b5dd85678265f46eee1"
+  },
+  {
     "path": "media/agenda/brothers-in-band-puertollano-2026.jpg",
     "bytes": 294514,
     "sha256": "68e0b4d343215d067ff93c95afd6759ae75b6f67cd8c79dbff40aa34d3018346"
