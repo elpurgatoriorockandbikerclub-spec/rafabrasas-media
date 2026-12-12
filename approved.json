@@ -3253,5 +3253,15 @@
     "path": "media/barbacoa/calabazas-doom-lentejas-setas-2026.webp",
     "bytes": 318386,
     "sha256": "a5735059e513807a968b5c2d2a24b30d0c5dfadfd24b22541b0ca24bf3ff4466"
+  },
+  {
+    "path": "media/news/opeth-sorceress-decimo-aniversario-2027.jpg",
+    "bytes": 87993,
+    "sha256": "2d3b731bb2668b96700810e9690b47ddaa6fb7b92176aa4bad4948deb21ec106"
+  },
+  {
+    "path": "media/news/season-of-mist-30-anos-documental-2026.jpg",
+    "bytes": 246922,
+    "sha256": "b8fafb649fca72538f9f0f9a1583b96647f37d4ea29dff4d772fa7b0eaef3705"
   }
 ]
