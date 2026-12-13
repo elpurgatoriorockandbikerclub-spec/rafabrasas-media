@@ -3268,5 +3268,10 @@
     "path": "media/news/faith-no-more-oakland-2026.webp",
     "bytes": 62094,
     "sha256": "6fd513b904be178198c54344fdd1f9b486ebea5b6b56dbf4d35427216f93857c"
+  },
+  {
+    "path": "media/metal-games/kiss-psycho-circus-2000-pc-eu.jpg",
+    "bytes": 157020,
+    "sha256": "baf5764da9ae6cecac0472086bd72a10aeeda11bddc56ebe69e510bffaa7df85"
   }
 ]
