@@ -3273,5 +3273,10 @@
     "path": "media/metal-games/kiss-psycho-circus-2000-pc-eu.jpg",
     "bytes": 157020,
     "sha256": "baf5764da9ae6cecac0472086bd72a10aeeda11bddc56ebe69e510bffaa7df85"
+  },
+  {
+    "path": "media/news/deen-castronovo-journey-2026.jpg",
+    "bytes": 159087,
+    "sha256": "6496c1acf4c230728366fc9e3375de53e14267933e960f8bbe95cbc4134c9a76"
   }
 ]
