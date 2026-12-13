@@ -3263,5 +3263,10 @@
     "path": "media/news/season-of-mist-30-anos-documental-2026.jpg",
     "bytes": 246922,
     "sha256": "b8fafb649fca72538f9f0f9a1583b96647f37d4ea29dff4d772fa7b0eaef3705"
+  },
+  {
+    "path": "media/news/faith-no-more-oakland-2026.webp",
+    "bytes": 62094,
+    "sha256": "6fd513b904be178198c54344fdd1f9b486ebea5b6b56dbf4d35427216f93857c"
   }
 ]
