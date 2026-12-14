@@ -3278,5 +3278,10 @@
     "path": "media/news/deen-castronovo-journey-2026.jpg",
     "bytes": 159087,
     "sha256": "6496c1acf4c230728366fc9e3375de53e14267933e960f8bbe95cbc4134c9a76"
+  },
+  {
+    "path": "media/news/arcanxo-2027-itp.jpg",
+    "bytes": 152532,
+    "sha256": "a09b155904b02c5c0d57d48d83da74f698e9102f6a14e91797d34bffdd95c030"
   }
 ]
