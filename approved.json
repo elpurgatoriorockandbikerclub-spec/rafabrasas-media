@@ -3283,5 +3283,10 @@
     "path": "media/news/arcanxo-2027-itp.jpg",
     "bytes": 152532,
     "sha256": "a09b155904b02c5c0d57d48d83da74f698e9102f6a14e91797d34bffdd95c030"
+  },
+  {
+    "path": "media/agenda/maneras-de-vivir-malagon-2026.jpg",
+    "bytes": 541261,
+    "sha256": "82f89dbd70f82adbddf4cbde4cb8094a172402aaa5aa47352a243af48459f95b"
   }
 ]
