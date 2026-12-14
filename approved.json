@@ -3288,5 +3288,20 @@
     "path": "media/agenda/maneras-de-vivir-malagon-2026.jpg",
     "bytes": 541261,
     "sha256": "82f89dbd70f82adbddf4cbde4cb8094a172402aaa5aa47352a243af48459f95b"
+  },
+  {
+    "path": "media/news/richie-kotzen-spain-2027.jpg",
+    "bytes": 292750,
+    "sha256": "62e9d518a198e7aab0866fc141e29379e154d72ca4842398ea971070daf9c273"
+  },
+  {
+    "path": "media/news/rock-the-sun-2027.jpg",
+    "bytes": 300887,
+    "sha256": "571050c59984d79823aa8845440d119125c4833157a00bd9909814f8388d183f"
+  },
+  {
+    "path": "media/news/poseidon-rock-fest-2027.webp",
+    "bytes": 407482,
+    "sha256": "24c18038efc8e36a1ddd83e1fdc69c1193f518a53eba93beb313bc6eb6331fc8"
   }
 ]
