@@ -3323,5 +3323,15 @@
     "path": "media/agenda/amorphis-insomnium-madrid-2027.jpg",
     "bytes": 216844,
     "sha256": "e4d79149b75488b9a7312d12e956c5ad267b9d2762cd59c6eaaa8f2aa269abbb"
+  },
+  {
+    "path": "media/news/mgla-espana-2027.jpg",
+    "bytes": 105191,
+    "sha256": "288911988b6b736c491a52d70b871a3fbe86938edba61e9c6785d243d56da47e"
+  },
+  {
+    "path": "media/news/carach-angren-espana-2027.jpg",
+    "bytes": 103628,
+    "sha256": "bf111e40ad27cb6700ccf4f3538c462d6c0aa64cd76573abf9f01ca4cdde63e3"
   }
 ]
