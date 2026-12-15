@@ -3303,5 +3303,25 @@
     "path": "media/news/poseidon-rock-fest-2027.webp",
     "bytes": 407482,
     "sha256": "24c18038efc8e36a1ddd83e1fdc69c1193f518a53eba93beb313bc6eb6331fc8"
+  },
+  {
+    "path": "media/news/sylvania-aranguren-2026.jpg",
+    "bytes": 167181,
+    "sha256": "29314283b0372f1fe910bf2648fb04b3e0f7ad4624e773af09b8c4894d03a58f"
+  },
+  {
+    "path": "media/news/unto-others-nothing-lasts-forever-2027.png",
+    "bytes": 612282,
+    "sha256": "389415455f2ed13af5990ae8faec56eb6729a38417bc2fcf8cfaa23502526625"
+  },
+  {
+    "path": "media/agenda/amorphis-insomnium-barcelona-2027.jpg",
+    "bytes": 207375,
+    "sha256": "71c6e78f3aa222b027d1d4e6ec3e505ded48c776316c5ad543350320056dee1c"
+  },
+  {
+    "path": "media/agenda/amorphis-insomnium-madrid-2027.jpg",
+    "bytes": 216844,
+    "sha256": "e4d79149b75488b9a7312d12e956c5ad267b9d2762cd59c6eaaa8f2aa269abbb"
   }
 ]
