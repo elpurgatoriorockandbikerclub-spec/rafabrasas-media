@@ -3333,5 +3333,25 @@
     "path": "media/news/carach-angren-espana-2027.jpg",
     "bytes": 103628,
     "sha256": "bf111e40ad27cb6700ccf4f3538c462d6c0aa64cd76573abf9f01ca4cdde63e3"
+  },
+  {
+    "path": "media/news/barnanroll-warmup-2027.jpg",
+    "bytes": 934706,
+    "sha256": "8ed24453484406fdc1f41d31d173d7394ead0ec56577d277f623f1ce14e53db9"
+  },
+  {
+    "path": "media/news/wolfheart-feathers-dark-as-death-2027.jpg",
+    "bytes": 370634,
+    "sha256": "ecd0f4b3a3dfe99f9c56037aa92a7d3b19a6dcf0e520f9d7e6c95710142595a3"
+  },
+  {
+    "path": "media/news/toto-barts-2027.jpg",
+    "bytes": 433571,
+    "sha256": "78dc2ba68297614595046ad246d957a6a687a447c5b8470c45016742b8fae67d"
+  },
+  {
+    "path": "media/news/wolfbrigade-badalona-2027.jpg",
+    "bytes": 220465,
+    "sha256": "4d33307043603e552b74c6015cc4abe72fdd39a415851541605b53f1a8e689d4"
   }
 ]
