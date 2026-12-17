@@ -3368,5 +3368,15 @@
     "path": "media/news/alice-cooper-pamplona-2027.jpg",
     "bytes": 252416,
     "sha256": "3039e172dd82e4b7a394d7d6b90d30611c668ec0c903520d09da1bf26b5eed2f"
+  },
+  {
+    "path": "media/news/yellow-eyes-sotabosc-2027.jpg",
+    "bytes": 298088,
+    "sha256": "36aa3d3476e23da0b4d27bf4ed8b31cb0f095d3165d50be828c309e95a14053d"
+  },
+  {
+    "path": "media/news/alice-cooper-murcia-2027.jpg",
+    "bytes": 153394,
+    "sha256": "c22c80a553de728c0e1a6974372b3e27d47699dc2041f160a25acb176ecbd93f"
   }
 ]
