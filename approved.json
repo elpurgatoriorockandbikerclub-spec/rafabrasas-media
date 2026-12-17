@@ -3353,5 +3353,20 @@
     "path": "media/news/wolfbrigade-badalona-2027.jpg",
     "bytes": 220465,
     "sha256": "4d33307043603e552b74c6015cc4abe72fdd39a415851541605b53f1a8e689d4"
+  },
+  {
+    "path": "media/news/shakra-lennons-2026.jpg",
+    "bytes": 374380,
+    "sha256": "47e83aa1ccbd292d35de35b789fc2af9510bc2292d31681f9a3db610e051bd97"
+  },
+  {
+    "path": "media/news/okkult-session-2027.jpg",
+    "bytes": 378915,
+    "sha256": "4c2a7f730c0e01b4e47e4e8800059a397ff280d532f36fd33f95ccd1169cac78"
+  },
+  {
+    "path": "media/news/alice-cooper-pamplona-2027.jpg",
+    "bytes": 252416,
+    "sha256": "3039e172dd82e4b7a394d7d6b90d30611c668ec0c903520d09da1bf26b5eed2f"
   }
 ]
