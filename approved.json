@@ -3378,5 +3378,10 @@
     "path": "media/news/alice-cooper-murcia-2027.jpg",
     "bytes": 153394,
     "sha256": "c22c80a553de728c0e1a6974372b3e27d47699dc2041f160a25acb176ecbd93f"
+  },
+  {
+    "path": "media/barbacoa/sepia-plancha-post-metal-2026.webp",
+    "bytes": 345068,
+    "sha256": "6ec923d5baef2ade0b581d258a8c43ff168fabff00c88f12466097dd243970b5"
   }
 ]
