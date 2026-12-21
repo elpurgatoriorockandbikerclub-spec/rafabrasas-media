@@ -3393,5 +3393,10 @@
     "path": "media/news/gallows-chaos-2026.jpg",
     "bytes": 69420,
     "sha256": "78088e15f801eb73b5d288edadcbb8830e7f0835c7d345a7445ab626467f0b34"
+  },
+  {
+    "path": "media/metal-games/lp-recharge-2013-digital-cover.png",
+    "bytes": 691029,
+    "sha256": "1e1f1b102b13a9768887b685bcf7a2079a778680312c0288ae222919333964f7"
   }
 ]
