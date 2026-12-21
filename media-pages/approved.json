@@ -3393,5 +3393,25 @@
     "path": "media/news/gallows-chaos-2026.jpg",
     "bytes": 69420,
     "sha256": "78088e15f801eb73b5d288edadcbb8830e7f0835c7d345a7445ab626467f0b34"
+  },
+  {
+    "path": "media/metal-games/lp-recharge-2013-digital-cover.png",
+    "bytes": 691029,
+    "sha256": "1e1f1b102b13a9768887b685bcf7a2079a778680312c0288ae222919333964f7"
+  },
+  {
+    "path": "media/news/leaves-eyes-zoe-federoff-2026.jpg",
+    "bytes": 266357,
+    "sha256": "cc4269ac329258d4b391d239e4cb77e2ce2846f11ec9ac0629925a3f8c65ffc7"
+  },
+  {
+    "path": "media/news/eyehategod-blast-spain-2027.jpeg",
+    "bytes": 151499,
+    "sha256": "4907005d0821897938dd32bb4107973cedd7828c05fca5eb6cfc1b399d45e9e8"
+  },
+  {
+    "path": "media/agenda/2027/obon-fest-2027.jpeg",
+    "bytes": 418465,
+    "sha256": "6099680bb44fad3ca52f811acd9b74674815ad973a1a09108480eb837092a335"
   }
 ]
