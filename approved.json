@@ -3388,5 +3388,10 @@
     "path": "media/news/be-prog-my-friend-cartel-2027.jpg",
     "bytes": 261728,
     "sha256": "08634921ab233908b639ea0395cedfe0571fbb5a2e7883310a6fd599a61cf8d9"
+  },
+  {
+    "path": "media/news/gallows-chaos-2026.jpg",
+    "bytes": 69420,
+    "sha256": "78088e15f801eb73b5d288edadcbb8830e7f0835c7d345a7445ab626467f0b34"
   }
 ]
