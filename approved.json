@@ -3383,5 +3383,10 @@
     "path": "media/barbacoa/sepia-plancha-post-metal-2026.webp",
     "bytes": 345068,
     "sha256": "6ec923d5baef2ade0b581d258a8c43ff168fabff00c88f12466097dd243970b5"
+  },
+  {
+    "path": "media/news/be-prog-my-friend-cartel-2027.jpg",
+    "bytes": 261728,
+    "sha256": "08634921ab233908b639ea0395cedfe0571fbb5a2e7883310a6fd599a61cf8d9"
   }
 ]
