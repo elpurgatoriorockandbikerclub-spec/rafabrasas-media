@@ -3413,5 +3413,20 @@
     "path": "media/agenda/2027/obon-fest-2027.jpeg",
     "bytes": 418465,
     "sha256": "6099680bb44fad3ca52f811acd9b74674815ad973a1a09108480eb837092a335"
+  },
+  {
+    "path": "media/news/gorguts-pages-on-a-death-bed-2027.jpg",
+    "bytes": 217599,
+    "sha256": "6c46cd495e8db5b9b9ffde9f3dbcd3ec473f8564e4bfdaf719704b985a8f0f03"
+  },
+  {
+    "path": "media/news/bobby-barth-axeology.jpg",
+    "bytes": 51578,
+    "sha256": "68bf39cd1e34c8ccf56d38d7ca7221d7b5b76f87440eee3a1bc9d3a00deb164a"
+  },
+  {
+    "path": "media/agenda/2027/figasound-2027.jpg",
+    "bytes": 170023,
+    "sha256": "12ac335f3715606c8825ceb2aa5a199e359a43e314b86bdb0fa3a6ee637c7eac"
   }
 ]
