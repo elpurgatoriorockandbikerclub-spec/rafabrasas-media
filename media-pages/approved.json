@@ -3428,5 +3428,15 @@
     "path": "media/agenda/2027/figasound-2027.jpg",
     "bytes": 170023,
     "sha256": "12ac335f3715606c8825ceb2aa5a199e359a43e314b86bdb0fa3a6ee637c7eac"
+  },
+  {
+    "path": "media/news/manntra-wild-hunt-2026.jpg",
+    "bytes": 439817,
+    "sha256": "b2c408fad6235e971fa05e223020cedad8eb01969bca314150399c936eee8389"
+  },
+  {
+    "path": "media/news/a-somber-funeral-may-the-sky-2026.jpg",
+    "bytes": 678523,
+    "sha256": "982090ba265ec9ed2e083eca4a4b91ed464b301da10b2891a9d8b0cc4eea29e6"
   }
 ]
