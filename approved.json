@@ -3443,5 +3443,15 @@
     "path": "media/agenda/2027/feto-fest-v-torello.jpg",
     "bytes": 965355,
     "sha256": "6cfcdb80073800568d4d0849ae7ef94d2115fc4d196be09017b6298da9ae7eed"
+  },
+  {
+    "path": "media/barbacoa/costillar-vacuno-navidad-metal-2026.webp",
+    "bytes": 474154,
+    "sha256": "a0a106535684747844756e7b9985d6b4a135ef22c36414f6b9d99214c2dbd8c6"
+  },
+  {
+    "path": "media/news/nightfall-70000-tons-2027.jpg",
+    "bytes": 456579,
+    "sha256": "39982f89284c482b4810557f86e56f9673688331855f5dc8173080f2bf97684f"
   }
 ]
