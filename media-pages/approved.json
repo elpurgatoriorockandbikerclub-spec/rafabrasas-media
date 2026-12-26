@@ -3438,5 +3438,10 @@
     "path": "media/news/a-somber-funeral-may-the-sky-2026.jpg",
     "bytes": 678523,
     "sha256": "982090ba265ec9ed2e083eca4a4b91ed464b301da10b2891a9d8b0cc4eea29e6"
+  },
+  {
+    "path": "media/agenda/2027/feto-fest-v-torello.jpg",
+    "bytes": 965355,
+    "sha256": "6cfcdb80073800568d4d0849ae7ef94d2115fc4d196be09017b6298da9ae7eed"
   }
 ]
