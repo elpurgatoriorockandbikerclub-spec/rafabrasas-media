@@ -3453,5 +3453,10 @@
     "path": "media/news/nightfall-70000-tons-2027.jpg",
     "bytes": 456579,
     "sha256": "39982f89284c482b4810557f86e56f9673688331855f5dc8173080f2bf97684f"
+  },
+  {
+    "path": "media/metal-games/perfect-performer-the-yellow-monkey-1999-ps1-jp.jpg",
+    "bytes": 272788,
+    "sha256": "50a7ce2c67912820fcc98ffad3bab6ef7b972e5f2917ea696368daa5ec962bd7"
   }
 ]
