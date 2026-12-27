@@ -3458,5 +3458,10 @@
     "path": "media/metal-games/perfect-performer-the-yellow-monkey-1999-ps1-jp.jpg",
     "bytes": 272788,
     "sha256": "50a7ce2c67912820fcc98ffad3bab6ef7b972e5f2917ea696368daa5ec962bd7"
+  },
+  {
+    "path": "media/agenda/2027/fiesta-duque-vitoria.jpg",
+    "bytes": 160271,
+    "sha256": "057b10a709827b08e77a12c3abd0156a134bd86065e0bc22e700c78a71290b68"
   }
 ]
