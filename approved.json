@@ -3468,5 +3468,10 @@
     "path": "media/news/face-yourself-ungrateful-2026.jpg",
     "bytes": 64657,
     "sha256": "7aba61a124745f04c7ba59c95e43001290d7aba75ce569bbf27b8279ebcea6a1"
+  },
+  {
+    "path": "media/news/running-wild-tributo-the-awaken-2026.jpg",
+    "bytes": 223449,
+    "sha256": "b4b632910bac7a3ee15c3bbdcae2b2b84ca1e42562c6510b2607cb737e502953"
   }
 ]
