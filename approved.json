@@ -3473,5 +3473,15 @@
     "path": "media/news/running-wild-tributo-the-awaken-2026.jpg",
     "bytes": 223449,
     "sha256": "b4b632910bac7a3ee15c3bbdcae2b2b84ca1e42562c6510b2607cb737e502953"
+  },
+  {
+    "path": "media/news/atheist-drums-of-war-madrid-2027.jpg",
+    "bytes": 67972,
+    "sha256": "a502af421656671784ed305d7c5096cd87cb328011cbd13d1f69e1740c4c99a6"
+  },
+  {
+    "path": "media/agenda/2027/drums-of-war-madrid-2027.jpg",
+    "bytes": 231390,
+    "sha256": "07350c4b992449d455e2a5a5945ca738824b88058cc288bde3bb50813e3524ef"
   }
 ]
