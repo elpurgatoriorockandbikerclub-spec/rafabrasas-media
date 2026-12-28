@@ -3463,5 +3463,10 @@
     "path": "media/agenda/2027/fiesta-duque-vitoria.jpg",
     "bytes": 160271,
     "sha256": "057b10a709827b08e77a12c3abd0156a134bd86065e0bc22e700c78a71290b68"
+  },
+  {
+    "path": "media/news/face-yourself-ungrateful-2026.jpg",
+    "bytes": 64657,
+    "sha256": "7aba61a124745f04c7ba59c95e43001290d7aba75ce569bbf27b8279ebcea6a1"
   }
 ]
