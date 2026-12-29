@@ -3483,5 +3483,10 @@
     "path": "media/agenda/2027/drums-of-war-madrid-2027.jpg",
     "bytes": 231390,
     "sha256": "07350c4b992449d455e2a5a5945ca738824b88058cc288bde3bb50813e3524ef"
+  },
+  {
+    "path": "media/news/lee-aaron-re-vamp-memorias-2026.webp",
+    "bytes": 60924,
+    "sha256": "f44c7b6c4385192f4be2aa1260fab6765507556ab55ad39efb9bb93d7c121aae"
   }
 ]
