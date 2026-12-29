@@ -3488,5 +3488,10 @@
     "path": "media/news/lee-aaron-re-vamp-memorias-2026.webp",
     "bytes": 60924,
     "sha256": "f44c7b6c4385192f4be2aa1260fab6765507556ab55ad39efb9bb93d7c121aae"
+  },
+  {
+    "path": "media/news/burning-witches-kim-jennett-2026.jpg",
+    "bytes": 41791,
+    "sha256": "3bcf8f8dea6b3d67efd0c8a8d07b2e8fdef7e6e453a1606f0a6fd0d9a7cd9a39"
   }
 ]
