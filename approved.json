@@ -3513,5 +3513,15 @@
     "path": "media/news/immolation-milwaukee-metal-fest-2027.webp",
     "bytes": 117698,
     "sha256": "49cb4a2dac731aecc57a5104324a1d145cac386aa58a5739269cfb5a6a27347d"
+  },
+  {
+    "path": "media/news/kansas-murcia-on-2027.webp",
+    "bytes": 227776,
+    "sha256": "20911cd7fe9c42d6cfff9ed51e3a1b6284508336296f91d686edd70b15d8347a"
+  },
+  {
+    "path": "media/news/serious-black-final-ride-2026.webp",
+    "bytes": 219606,
+    "sha256": "1a819876203f0aa8f70486150597ce1f916ad33482e230689c4f2b578c103753"
   }
 ]
