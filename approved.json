@@ -3503,5 +3503,15 @@
     "path": "media/news/vimbio-comeza-o-xogo-prorroga-2026.jpg",
     "bytes": 97008,
     "sha256": "18f8aa49cc726997682714ba57dd049ff327376bbc981884a10f4339e0bc09d7"
+  },
+  {
+    "path": "media/news/taproot-welcome-columbus-2027.jpg",
+    "bytes": 34509,
+    "sha256": "76a666dee0bb9b17305ffab9655dedd13524631d555a47dd55e59c048f6336e9"
+  },
+  {
+    "path": "media/news/immolation-milwaukee-metal-fest-2027.webp",
+    "bytes": 117698,
+    "sha256": "49cb4a2dac731aecc57a5104324a1d145cac386aa58a5739269cfb5a6a27347d"
   }
 ]
