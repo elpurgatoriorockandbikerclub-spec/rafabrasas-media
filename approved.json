@@ -3538,5 +3538,10 @@
     "path": "media/news/emasculator-milwaukee-metal-fest-2027.webp",
     "bytes": 417172,
     "sha256": "15a745bced2a67dca01432ed7207b20adee2c44357081162b415d81028fe0fac"
+  },
+  {
+    "path": "media/news/alice-cooper-tio-pepe-jerez-2027.jpg",
+    "bytes": 41962,
+    "sha256": "6952f14b1999e0ba6633ad4eee709fa24c5f58600d58fbd053bb26432b4717e8"
   }
 ]
