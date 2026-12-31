@@ -3523,5 +3523,15 @@
     "path": "media/news/serious-black-final-ride-2026.webp",
     "bytes": 219606,
     "sha256": "1a819876203f0aa8f70486150597ce1f916ad33482e230689c4f2b578c103753"
+  },
+  {
+    "path": "media/news/will-ramos-subasta-benefica-2026.webp",
+    "bytes": 81356,
+    "sha256": "cf27088b317f1fde516e284009a9e4c159b8c546e91a81aa61cb8a618c9d563d"
+  },
+  {
+    "path": "media/news/callous-daoboys-alexandra-palace-2026.webp",
+    "bytes": 211978,
+    "sha256": "1ebd8f2808e3504264dd78582b3989b0288c2530c5319ad1afc41209ceaea033"
   }
 ]
