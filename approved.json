@@ -3533,5 +3533,10 @@
     "path": "media/news/callous-daoboys-alexandra-palace-2026.webp",
     "bytes": 211978,
     "sha256": "1ebd8f2808e3504264dd78582b3989b0288c2530c5319ad1afc41209ceaea033"
+  },
+  {
+    "path": "media/news/emasculator-milwaukee-metal-fest-2027.webp",
+    "bytes": 417172,
+    "sha256": "15a745bced2a67dca01432ed7207b20adee2c44357081162b415d81028fe0fac"
   }
 ]
