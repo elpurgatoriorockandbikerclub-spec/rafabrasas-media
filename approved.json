@@ -3548,5 +3548,20 @@
     "path": "media/news/hangersoul-reborn-through-pain-part-ii-2027.webp",
     "bytes": 149678,
     "sha256": "f0628b016a2cd963c2ec2232efe9f9252a144385cfedb498a440b65059dcf2bc"
+  },
+  {
+    "path": "media/barbacoa/trucha-plancha-alubias-pimiento-limon-2027.webp",
+    "bytes": 186958,
+    "sha256": "323352b2fd2f79974047e9553cf1fedd901656a7339bb36e9ab8378fbd146bac"
+  },
+  {
+    "path": "media/news/moonlight-haze-70000-tons-2027.webp",
+    "bytes": 102354,
+    "sha256": "7f0908dda5a801ad1068d63e6abd8fd4e703f7aeaad8bfe892165a0fc992dd63"
+  },
+  {
+    "path": "media/news/aixa-diego-de-haro-bateria-2027.webp",
+    "bytes": 40008,
+    "sha256": "327956cdae1c9343495c7986b5beeb2ef827e0d85b09125bea2940edc153d4b3"
   }
 ]
