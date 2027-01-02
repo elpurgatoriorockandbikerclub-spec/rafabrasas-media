@@ -3563,5 +3563,10 @@
     "path": "media/news/aixa-diego-de-haro-bateria-2027.webp",
     "bytes": 40008,
     "sha256": "327956cdae1c9343495c7986b5beeb2ef827e0d85b09125bea2940edc153d4b3"
+  },
+  {
+    "path": "media/brasero/overkill-derek-tailer-salida-2027.webp",
+    "bytes": 67304,
+    "sha256": "8177746d55265d093d89e1d3dc64f25b794654fe33f607cce6e11fda0f903bde"
   }
 ]
