@@ -3568,5 +3568,10 @@
     "path": "media/brasero/overkill-derek-tailer-salida-2027.webp",
     "bytes": 67304,
     "sha256": "8177746d55265d093d89e1d3dc64f25b794654fe33f607cce6e11fda0f903bde"
+  },
+  {
+    "path": "media/news/orange-viper-decadence-2027.webp",
+    "bytes": 50254,
+    "sha256": "d6c602123bec34f11e4b09e73855547f261ebbbdaea468729db4d6d065fd81b3"
   }
 ]
